@@ -7,6 +7,17 @@ var builder = WebApplication.CreateBuilder(args);
 // Connect SQLite database
 builder.Services.AddDbContext<TicketDbContext>(options => options.UseSqlite(builder.Configuration.GetConnectionString("DefaultConnection")));
 
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowAngularClient",
+        policy =>
+        {
+            policy.WithOrigins("http://localhost:4200")
+                  .AllowAnyHeader()
+                  .AllowAnyMethod();
+        });
+});
+
 //Extract all the modules
 var moduleType = typeof(IModule);
 var modules = AppDomain.CurrentDomain.GetAssemblies()
@@ -29,17 +40,17 @@ builder.Services.AddSwaggerGen();
 
 var app = builder.Build();
 
-foreach(var module in modules) 
-{
-    module.MapEndpoints(app);
-}
+app.UseRouting(); // Optional but recommended for endpoint resolution
+app.UseCors("AllowAngularClient"); // Always before endpoints
 
-// Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
-    app.Use(async (context, next) => 
+    app.UseSwagger();
+    app.UseSwaggerUI();
+
+    app.Use(async (context, next) =>
     {
-        if(context.Request.Path == "/")
+        if (context.Request.Path == "/")
         {
             context.Response.Redirect("/swagger");
             return;
@@ -47,11 +58,13 @@ if (app.Environment.IsDevelopment())
 
         await next();
     });
-
-    app.UseSwagger();
-    app.UseSwaggerUI();
 }
 
+foreach (var module in modules)
+{
+    module.MapEndpoints(app);
+}
 
 app.Run();
+
 

@@ -1,0 +1,65 @@
+####################################
+# Global settings (for all OS types)
+####################################
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+####################################
+# ASP.NET Core (.NET) – /ticketapi
+####################################
+
+# Build output – scoped only to /ticketapi
+/ticketapi/bin/
+/ticketapi/obj/
+
+# Visual Studio settings specific to /ticketapi
+/ticketapi/.vs/
+/ticketapi/*.user
+/ticketapi/*.suo
+/ticketapi/*.vspx
+/ticketapi/*.vsp
+/ticketapi/*.csproj.user
+
+# Static site content and build artefacts
+/ticketapi/wwwroot/
+
+# Optional: Environment-specific app settings (may include secrets)
+/ticketapi/appsettings.*.json
+
+####################################
+# React (Node.js) – /ticketui
+####################################
+
+# Dependency directory
+/ticketui/node_modules/
+
+# Build output
+/ticketui/build/
+/ticketui/dist/
+
+# Environment variable files
+/ticketui/.env.local
+/ticketui/.env.development.local
+/ticketui/.env.test.local
+/ticketui/.env.production.local
+
+# Debug and error logs
+/ticketui/npm-debug.log*
+/ticketui/yarn-debug.log*
+/ticketui/yarn-error.log*
+
+# Cache files
+/ticketui/.eslintcache
+
+####################################
+# Environment variables (root)
+####################################
+.env
