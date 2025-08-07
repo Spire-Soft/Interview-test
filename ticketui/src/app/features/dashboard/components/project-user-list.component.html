@@ -1,0 +1,12 @@
+<h3>📁 Projects</h3>
+<div class="project-user-list">
+  @for (project of projects; track project.id) {
+    <div class="project-item">
+      <h4>{{ project.name }}</h4>
+      <!-- <p class="no-users">User assignment data not available via API.</p> -->
+    </div>
+  }
+  @if (projects.length === 0) {
+    <p>No projects found.</p>
+  }
+</div>

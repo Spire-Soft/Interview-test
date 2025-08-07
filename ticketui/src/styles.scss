@@ -1,1 +1,154 @@
 /* You can add global styles to this file, and also import other style files */
+
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--background-color);  // ensures full-page background
+  color: var(--text-color);
+  font-family: 'Segoe UI', sans-serif;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+:root {
+  --background-color: #f9fafb;
+  --card-background-color: #ffffff;
+  --text-color: #1a202c;
+  --secondary-text-color: #4a5568;
+  --border-color: #e2e8f0;
+  --primary-color: #3182ce;
+  --primary-hover-color: #2b6cb0;
+  --shadow-color: rgba(0, 0, 0, 0.05);
+  --table-header-background: #f8f9fa;
+  --table-header-text-color: #495057;
+  --hover-background-color: #f1f1f1;
+}
+
+.dark-theme {
+  --background-color: #1a202c;
+  --card-background-color: #2d3748;
+  --text-color: #edf2f7;
+  --secondary-text-color: #a0aec0;
+  --border-color: #4a5568;
+  --primary-color: #63b3ed;
+  --primary-hover-color: #4299e1;
+  --shadow-color: rgba(0, 0, 0, 0.6);
+  --table-header-background: #3a475a;
+  --table-header-text-color: #edf2f7;
+  --hover-background-color: #3a475a;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 16px;
+  color: var(--text-color);
+  background-color: var(--background-color);
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+  color: var(--text-color); // uses the themed text colour
+  margin-bottom: 0.75rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+    color: var(--primary-hover-color);
+  }
+}
+
+.dark-theme body {
+  color: var(--text-color);
+}
+
+.card {
+  background-color: var(--card-background-color);
+  border: 1px solid var(--border-color);
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px var(--shadow-color);
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.dark-theme .card {
+  background-color: var(--dark-mode-bright-card-bg);
+  color: var(--dark-mode-bright-card-text);
+  border: 1px solid var(--dark-mode-bright-card-border);
+}
+
+.card-title {
+  color: var(--text-color);
+}
+
+.dark-theme .card-title {
+  color: var(--dark-mode-bright-card-text);
+}
+
+.card-text {
+  color: var(--secondary-text-color);
+}
+
+.dark-theme .card-text {
+  color: var(--primary-color); /* Keep primary color for values */
+}
+
+/* Apply theme variables to existing components */
+.dashboard-header h1 {
+  color: var(--text-color);
+}
+
+.dashboard-header p {
+  color: var(--secondary-text-color);
+}
+
+.combined-stats-card {
+  background-color: var(--card-background-color);
+  box-shadow: 0 4px 12px var(--shadow-color);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+
+  h3 {
+    color: var(--text-color);
+  }
+
+  .stat-label {
+    color: var(--secondary-text-color);
+  }
+
+  .stat-value {
+    color: var(--primary-color);
+  }
+}
+
+.dark-theme .combined-stats-card {
+  background-color: var(--dark-mode-bright-card-bg);
+  h3 {
+    color: var(--dark-mode-bright-card-text);
+  }
+  .stat-label {
+    color: var(--dark-mode-bright-card-secondary-text);
+  }
+  .stat-value {
+    color: var(--primary-color);
+  }
+}
+
+.card, a, button {
+  transition: all 0.2s ease-in-out;
+}
+
+.card-header {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-color);
+  margin-bottom: 0.75rem;
+}

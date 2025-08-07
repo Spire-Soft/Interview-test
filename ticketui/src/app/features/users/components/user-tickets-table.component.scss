@@ -1,0 +1,65 @@
+h3 {
+  margin-bottom: 15px;
+  color: var(--text-color);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.user-tickets-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--card-background-color); /* Use card background color */
+  /* Removed box-shadow */
+  border-radius: 8px;
+  overflow: hidden;
+
+  th,
+  td {
+    padding: 10px 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-color); /* Use a variable for border color */
+    color: var(--text-color); /* Ensure text is visible */
+  }
+
+  th {
+    background-color: var(--table-header-background); /* New variable for table header background */
+    font-weight: 600;
+    color: var(--table-header-text-color); /* New variable for table header text color */
+    text-transform: uppercase;
+    font-size: 0.8rem;
+  }
+
+  tbody tr:last-child td {
+    border-bottom: none;
+  }
+
+  tbody tr:hover {
+    background-color: var(--hover-background-color); /* New variable for hover background */
+  }
+
+  /* Styling for lists within table cells */
+  td ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin: 0;
+  }
+
+  td ul li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 4px;
+  }
+
+  td ul li::before {
+    content: '\2022'; /* A simple bullet point for table lists */
+    color: var(--primary-color);
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-weight: bold;
+  }
+}

@@ -1,0 +1,20 @@
+.user-list-container ul {
+  list-style-type: none; /* Remove default bullet points */
+  padding-left: 0; /* Remove default padding */
+}
+
+.user-list-container ul li {
+  color: var(--text-color);
+  position: relative;
+  padding-left: 20px; /* Space for the custom bullet */
+  margin-bottom: 8px;
+}
+
+.user-list-container ul li::before {
+  content: '\2192'; /* Unicode for a right arrow */
+  color: var(--primary-color); /* Or any catchy color */
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-weight: bold;
+}

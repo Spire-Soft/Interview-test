@@ -1,0 +1,22 @@
+<div class="dashboard-container">
+  <div class="stats-container">
+    @if (stats()) {
+      <app-combined-stats-card [totalProjects]="stats()!.totalProjects" [totalTickets]="stats()!.totalTickets"></app-combined-stats-card>
+    }
+  </div>
+
+  <div class="lists-container">
+    <div class="project-list">
+      <app-project-user-list [projects]="projects()"></app-project-user-list>
+    </div>
+    <div class="user-list">
+      <app-user-list [users]="usersWithTicketCounts()"></app-user-list>
+    </div>
+  </div>
+
+  <div class="table-container">
+    <h2>🧾 Users and Their Assigned Tickets Tickets</h2>
+    <app-user-tickets-table [usersWithTicketCounts]="usersWithTicketCounts()"></app-user-tickets-table>
+  </div>
+
+</div>

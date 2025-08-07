@@ -1,0 +1,38 @@
+<div class="table-responsive">
+  <table class="user-tickets-table">
+    <thead>
+      <tr>
+        <th>User</th>
+        <th>Assigned Tickets</th>
+        <th>Assigned Ticket Tasks</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (user of usersWithTicketCounts; track user.id) {
+        <tr>
+          <td>{{ user.name }}</td>
+          <td>
+            <ul>
+              @for (ticket of user.assignedTickets; track ticket.id) {
+                <li>{{ ticket.description }} (Project: {{ ticket.projectName }})</li>
+              }
+              @if (user.assignedTickets.length === 0) {
+                <li>No assigned tickets.</li>
+              }
+            </ul>
+          </td>
+          <td>
+            <ul>
+              @for (task of user.assignedTicketTasks; track task.id) {
+                <li>{{ task.description }} (Ticket: {{ task.ticketDescription }})</li>
+              }
+              @if (user.assignedTicketTasks.length === 0) {
+                <li>No assigned ticket tasks.</li>
+              }
+            </ul>
+          </td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>

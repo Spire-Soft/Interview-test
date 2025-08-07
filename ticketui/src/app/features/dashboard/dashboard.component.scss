@@ -1,0 +1,33 @@
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+}
+
+.stats-container {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+}
+
+.lists-container {
+  display: flex;
+  gap: 20px;
+}
+
+.project-list,
+.user-list {
+  flex: 1;
+  background-color: var(--card-background-color);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px var(--shadow-color);
+  padding: 15px;
+}
+
+.table-container {
+  background-color: var(--card-background-color);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px var(--shadow-color);
+  padding: 15px;
+}

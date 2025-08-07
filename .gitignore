@@ -1,0 +1,42 @@
+####################################
+# Global settings (for all OS types)
+####################################
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+*.swp
+
+####################################
+# ASP.NET Core (.NET) – /ticketapi
+####################################
+/ticketapi/bin/
+/ticketapi/obj/
+/ticketapi/.vs/
+/ticketapi/*.user
+/ticketapi/*.suo
+/ticketapi/*.vspx
+/ticketapi/*.vsp
+/ticketapi/wwwroot/
+/ticketapi/*.csproj.user
+/ticketapi/appsettings.*.json  # Optional: ignore secrets/configs
+
+####################################
+# React (Node.js) – /ticketui
+####################################
+/ticketui/node_modules/
+/ticketui/build/
+/ticketui/dist/
+/ticketui/.env.local
+/ticketui/.env.development.local
+/ticketui/.env.test.local
+/ticketui/.env.production.local
+/ticketui/npm-debug.log*
+/ticketui/yarn-debug.log*
+/ticketui/yarn-error.log*
+/ticketui/.eslintcache
+.env
