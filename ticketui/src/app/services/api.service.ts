@@ -2,6 +2,7 @@
 import { inject, Injectable } from '@angular/core';
 import { HttpClient, HttpErrorResponse, HttpParams } from '@angular/common/http';
 import { catchError, Observable, throwError } from 'rxjs';
+import { environment } from '../../environments/environment.prod';
 
 /**
  * A base service for making API requests.
@@ -22,7 +23,7 @@ export class ApiService {
    * @param params Optional HTTP parameters.
    * @returns An Observable of the HTTP response.
    */
-  private baseUrl = 'http://localhost:5019';
+  private baseUrl = environment.apiUrl;
 
   get<T>(path: string, params: HttpParams = new HttpParams()): Observable<T> {
     return this.http

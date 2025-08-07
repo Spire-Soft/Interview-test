@@ -14,8 +14,4 @@ export class ProjectService {
   getAllProjects(): Observable<Project[]> {
     return this.apiService.get<Project[]>(this.path);
   }
-
-  getProjectById(id: number): Observable<Project> {
-    return this.apiService.get<Project>(`${this.path}/${id}`);
-  }
 }

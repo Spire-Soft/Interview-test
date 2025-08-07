@@ -11,6 +11,12 @@
   width: 100%;
 }
 
+/* Make the top card take the full row */
+.stats-container app-combined-stats-card {
+  flex: 1 1 100%;
+  display: block;
+}
+
 .lists-container {
   display: flex;
   gap: 20px;

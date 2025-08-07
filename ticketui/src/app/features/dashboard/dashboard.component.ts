@@ -3,7 +3,7 @@ import { DashboardService } from '../../services/dashboard.service';
 import { DashboardStats } from '../../models/dashboard-stats.model';
 import { CombinedStatsCardComponent } from './components/combined-stats-card.component';
 
-import { UserTicketsTableComponent } from '../../features/users/components/user-tickets-table.component';
+import { UserTicketsTableComponent } from './components/user-tickets-table.component';
 import { ProjectUserListComponent } from './components/project-user-list.component';
 import { UserListComponent } from './components/user-list.component';
 
