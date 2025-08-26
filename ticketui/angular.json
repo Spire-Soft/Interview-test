@@ -32,9 +32,13 @@
               }
             ],
             "styles": [
-              "src/styles.scss"
+              "src/styles.scss",
+              "datatables.net-dt/css/dataTables.dataTables.css"
             ],
-            "scripts": []
+            "scripts": [
+              "jquery/dist/jquery.js",
+              "datatables.net/js/dataTables.js"
+            ]
           },
           "configurations": {
             "production": {
@@ -98,5 +102,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "f5317adc-fe6e-4ab9-9efd-617ec2c4e150"
   }
 }
