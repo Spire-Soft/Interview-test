@@ -1,0 +1,269 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|e:\\other\\infomatix_fork\\suvasish-backend\\interview-test\\ticketapi\\services\\projectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|solutionrelative:services\\projectservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|e:\\other\\infomatix_fork\\suvasish-backend\\interview-test\\ticketapi\\modules\\projectmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|solutionrelative:modules\\projectmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|e:\\other\\infomatix_fork\\suvasish-backend\\interview-test\\ticketapi\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|solutionrelative:models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|e:\\other\\infomatix_fork\\suvasish-backend\\interview-test\\ticketapi\\data\\ticketdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|solutionrelative:data\\ticketdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|e:\\other\\infomatix_fork\\suvasish-backend\\interview-test\\ticketapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|e:\\other\\infomatix_fork\\suvasish-backend\\interview-test\\ticketapi\\models\\tickettask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|solutionrelative:models\\tickettask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|e:\\other\\infomatix_fork\\suvasish-backend\\interview-test\\ticketapi\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|solutionrelative:models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|e:\\other\\infomatix_fork\\suvasish-backend\\interview-test\\ticketapi\\modules\\tickettaskmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|solutionrelative:modules\\tickettaskmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|e:\\other\\infomatix_fork\\suvasish-backend\\interview-test\\ticketapi\\services\\tickettaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|solutionrelative:services\\tickettaskservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|e:\\other\\infomatix_fork\\suvasish-backend\\interview-test\\ticketapi\\dtos\\dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|solutionrelative:dtos\\dto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|e:\\other\\infomatix_fork\\suvasish-backend\\interview-test\\ticketapi\\services\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|solutionrelative:services\\ticketservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|e:\\other\\infomatix_fork\\suvasish-backend\\interview-test\\ticketapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|e:\\other\\infomatix_fork\\suvasish-backend\\interview-test\\ticketapi\\modules\\ticketmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|solutionrelative:modules\\ticketmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|e:\\other\\infomatix_fork\\suvasish-backend\\interview-test\\ticketapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|e:\\other\\infomatix_fork\\suvasish-backend\\interview-test\\ticketapi\\imodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1160C37-D0C2-9342-FBF2-51D5C20DF02E}|ticketapi.csproj|solutionrelative:imodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Project.cs",
+              "DocumentMoniker": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Models\\Project.cs",
+              "RelativeDocumentMoniker": "Models\\Project.cs",
+              "ToolTip": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Models\\Project.cs",
+              "RelativeToolTip": "Models\\Project.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T19:26:39.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "Models\\Ticket.cs",
+              "ToolTip": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Models\\Ticket.cs",
+              "RelativeToolTip": "Models\\Ticket.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T19:02:16.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AQIAAAgAAACwZWZmZmYkwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-08T18:58:03.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TicketTaskService.cs",
+              "DocumentMoniker": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Services\\TicketTaskService.cs",
+              "RelativeDocumentMoniker": "Services\\TicketTaskService.cs",
+              "ToolTip": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Services\\TicketTaskService.cs",
+              "RelativeToolTip": "Services\\TicketTaskService.cs",
+              "ViewState": "AQIAACAAAADALzMzMzMwwC0AAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T11:09:52.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TicketService.cs",
+              "DocumentMoniker": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Services\\TicketService.cs",
+              "RelativeDocumentMoniker": "Services\\TicketService.cs",
+              "ToolTip": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Services\\TicketService.cs",
+              "RelativeToolTip": "Services\\TicketService.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAAAC0AAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T11:09:33.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TicketTaskModule.cs",
+              "DocumentMoniker": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Modules\\TicketTaskModule.cs",
+              "RelativeDocumentMoniker": "Modules\\TicketTaskModule.cs",
+              "ToolTip": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Modules\\TicketTaskModule.cs",
+              "RelativeToolTip": "Modules\\TicketTaskModule.cs",
+              "ViewState": "AQIAAAoAAAC4ZWZmZmYywCAAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T11:09:11.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProjectService.cs",
+              "DocumentMoniker": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Services\\ProjectService.cs",
+              "RelativeDocumentMoniker": "Services\\ProjectService.cs",
+              "ToolTip": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Services\\ProjectService.cs",
+              "RelativeToolTip": "Services\\ProjectService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAUwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T10:51:18.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DTO.cs",
+              "DocumentMoniker": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\DTOs\\DTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\DTO.cs",
+              "ToolTip": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\DTOs\\DTO.cs",
+              "RelativeToolTip": "DTOs\\DTO.cs",
+              "ViewState": "AQIAAAUAAABgLDMzMzM9wAwAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T11:51:39.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TicketTask.cs",
+              "DocumentMoniker": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Models\\TicketTask.cs",
+              "RelativeDocumentMoniker": "Models\\TicketTask.cs",
+              "ToolTip": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Models\\TicketTask.cs",
+              "RelativeToolTip": "Models\\TicketTask.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAIAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T17:31:18.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TicketDbContext.cs",
+              "DocumentMoniker": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Data\\TicketDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\TicketDbContext.cs",
+              "ToolTip": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Data\\TicketDbContext.cs",
+              "RelativeToolTip": "Data\\TicketDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T16:39:33.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProjectModule.cs",
+              "DocumentMoniker": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Modules\\ProjectModule.cs",
+              "RelativeDocumentMoniker": "Modules\\ProjectModule.cs",
+              "ToolTip": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Modules\\ProjectModule.cs",
+              "RelativeToolTip": "Modules\\ProjectModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T10:24:39.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "user.cs",
+              "DocumentMoniker": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Models\\user.cs",
+              "RelativeDocumentMoniker": "Models\\user.cs",
+              "ToolTip": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Models\\user.cs",
+              "RelativeToolTip": "Models\\user.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T15:20:54.55Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TicketModule.cs",
+              "DocumentMoniker": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Modules\\TicketModule.cs",
+              "RelativeDocumentMoniker": "Modules\\TicketModule.cs",
+              "ToolTip": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Modules\\TicketModule.cs",
+              "RelativeToolTip": "Modules\\TicketModule.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAowB0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T11:08:40.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IModule.cs",
+              "DocumentMoniker": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\IModule.cs",
+              "RelativeDocumentMoniker": "IModule.cs",
+              "ToolTip": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\IModule.cs",
+              "RelativeToolTip": "IModule.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T11:26:41.203Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAACEAAAAAAAAAAAAAAC8AAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T11:27:14.109Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

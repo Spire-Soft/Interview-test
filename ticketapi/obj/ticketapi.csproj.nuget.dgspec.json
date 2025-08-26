@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Repos\\test\\Interview-test\\ticketapi\\ticketapi.csproj": {}
+    "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\ticketapi.csproj": {}
   },
   "projects": {
-    "C:\\Repos\\test\\Interview-test\\ticketapi\\ticketapi.csproj": {
+    "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\ticketapi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Repos\\test\\Interview-test\\ticketapi\\ticketapi.csproj",
+        "projectUniqueName": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\ticketapi.csproj",
         "projectName": "ticketapi",
-        "projectPath": "C:\\Repos\\test\\Interview-test\\ticketapi\\ticketapi.csproj",
-        "packagesPath": "C:\\Users\\Meghraj\\.nuget\\packages\\",
-        "outputPath": "C:\\Repos\\test\\Interview-test\\ticketapi\\obj\\",
+        "projectPath": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\ticketapi.csproj",
+        "packagesPath": "C:\\Users\\suvas\\.nuget\\packages\\",
+        "outputPath": "E:\\Other\\Infomatix_Fork\\Suvasish-Backend\\Interview-test\\ticketapi\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Meghraj\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\suvas\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,6 +26,7 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -44,7 +45,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.100"
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -61,6 +62,12 @@
               "version": "[9.0.1, )"
             },
             "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[9.0.1, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
               "target": "Package",
               "version": "[9.0.1, )"
             },
@@ -88,7 +95,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.103/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
