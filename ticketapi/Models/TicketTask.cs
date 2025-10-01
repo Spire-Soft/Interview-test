@@ -8,6 +8,6 @@ public class TicketTask
     public required int TicketId { get; set; }
     public Ticket? Ticket { get; set; }
 
-    public required int UserId { get; set; }
+    public int? UserId { get; set; }
     public User? User { get; set; }
 }
