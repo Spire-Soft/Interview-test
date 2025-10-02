@@ -12,7 +12,7 @@ public class ProjectModule : IModule
 
     public void MapEndpoints(IEndpointRouteBuilder endpoints)
     {
-        // Get all projects
+    
         endpoints.MapGet("/projects", async (ProjectService service) =>
         {
             var projects = await service.ListProjectsAsync();
@@ -21,7 +21,7 @@ public class ProjectModule : IModule
         .WithName("GetProjects")
         .WithTags("Projects");
 
-        // Get a single project by ID
+
         endpoints.MapGet("/projects/{projectId}", async (ProjectService service, int projectId) =>
         {
             var project = await service.GetProjectByIdAsync(projectId);
@@ -30,7 +30,6 @@ public class ProjectModule : IModule
         .WithName("GetProjectById")
         .WithTags("Projects");
 
-        // Assign a user to a project
         endpoints.MapPost("/projects/{projectId}/assign/{userId}", async (ProjectService service, int projectId, int userId) =>
         {
             await service.AssignProjectToUserAsync(projectId, userId);

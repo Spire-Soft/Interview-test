@@ -13,7 +13,7 @@ public class UserService
         _db = db;
     }
 
-    // Get user by ID
+
     public async Task<UserDto?> GetUserByIdAsync(int userId)
     {
         var user = await _db.Users
@@ -34,7 +34,7 @@ public class UserService
         };
     }
 
-    // Get all users
+
     public async Task<List<UserDto>> ListUsersAsync()
     {
         var users = await _db.Users

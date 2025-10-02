@@ -12,7 +12,7 @@ public class UserModule : IModule
 
     public void MapEndpoints(IEndpointRouteBuilder endpoints)
     {
-        // Get all users
+
         endpoints.MapGet("/users", async (UserService service) =>
         {
             var users = await service.ListUsersAsync();
@@ -21,7 +21,7 @@ public class UserModule : IModule
         .WithName("GetUsers")
         .WithTags("Users");
 
-        // Get user by ID
+
         endpoints.MapGet("/users/{userId}", async (UserService service, int userId) =>
         {
             var user = await service.GetUserByIdAsync(userId);
