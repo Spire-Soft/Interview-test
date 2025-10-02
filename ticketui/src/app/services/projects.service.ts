@@ -16,7 +16,7 @@ export class ProjectsService {
     private _projects = signal<ProjectDto[]>([]);
     projects = this._projects.asReadonly();
 
-    projectCount = computed(() => this._projects().length);
+    projectsCount = computed(() => this._projects().length);
 
     constructor() {
         this.loadProjects();
