@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using Ticketapi.Data;
+using Ticketapi.DTOs;
 using Ticketapi.Models;
 
 namespace Ticketapi.Services;
@@ -13,8 +14,8 @@ public class TicketTaskService
         _db = db;
     }
 
-    // 1. Add a new TicketTask to an existing ticket
-    public async Task<TicketTask> AddTicketTaskAsync(int ticketId, string description, int? assignedUserId = null)
+
+    public async Task<TicketTaskDto> AddTicketTaskAsync(int ticketId, string description, int? assignedUserId = null)
     {
         var ticket = await _db.Tickets.FindAsync(ticketId);
         if (ticket == null)
@@ -29,13 +30,21 @@ public class TicketTaskService
 
         _db.TicketTasks.Add(task);
         await _db.SaveChangesAsync();
-        return task;
+        return new TicketTaskDto
+        {
+            Id = task.Id,
+            Description = task.Description,
+            TicketId = task.TicketId,
+            UserId = task.UserId
+        };
     }
 
-    // 2. Assign a TicketTask to a user
-    public async Task<TicketTask> AssignTicketTaskToUserAsync(int taskId, int userId)
+    public async Task<TicketTaskDto> AssignTicketTaskToUserAsync(int taskId, int userId)
     {
-        var task = await _db.TicketTasks.FindAsync(taskId);
+        var task = await _db.TicketTasks
+            .Include(t => t.User) 
+            .FirstOrDefaultAsync(t => t.Id == taskId);
+
         if (task == null)
             throw new Exception($"TicketTask with Id {taskId} not found.");
 
@@ -45,31 +54,63 @@ public class TicketTaskService
 
         task.UserId = userId;
         await _db.SaveChangesAsync();
-        return task;
+
+        return new TicketTaskDto
+        {
+            Id = task.Id,
+            Description = task.Description,
+            UserId = task.UserId,
+        };
     }
 
-    // 3. List tasks (optionally filtered by assigned user)
-    public async Task<List<TicketTask>> ListTicketTasksAsync(int? assignedUserId = null)
+
+    public async Task<List<TicketTaskDto>> ListTicketTasksAsync(int? assignedUserId = null)
     {
-        var query = _db.TicketTasks
-            .Include(t => t.Ticket)
-            .Include(t => t.User)
-            .AsQueryable();
+        var query = _db.TicketTasks.AsQueryable();
 
         if (assignedUserId.HasValue)
         {
             query = query.Where(t => t.UserId == assignedUserId.Value);
         }
 
-        return await query.ToListAsync();
+        var tasks = await query
+            .Include(t => t.User)
+            .Include(t => t.Ticket)
+            .ToListAsync();
+
+        return tasks.Select(t => new TicketTaskDto
+        {
+            Id = t.Id,
+            Description = t.Description,
+            TicketId = t.TicketId,
+            UserId = t.UserId,
+        }).ToList();
     }
 
-    // 4. List all tasks for a specific ticket
+
     public async Task<List<TicketTask>> ListTasksForTicketAsync(int ticketId)
     {
         return await _db.TicketTasks
             .Where(t => t.TicketId == ticketId)
             .Include(t => t.User)
             .ToListAsync();
+    }
+    
+    public async Task<TicketTaskDto?> GetTicketTaskByIdAsync(int taskId)
+    {
+        var task = await _db.TicketTasks
+            .Include(t => t.User)
+            .Include(t => t.Ticket)
+            .FirstOrDefaultAsync(t => t.Id == taskId);
+
+        if (task == null) return null;
+
+        return new TicketTaskDto
+        {
+            Id = task.Id,
+            Description = task.Description,
+            TicketId = task.TicketId,
+            UserId = task.UserId,
+        };
     }
 }
