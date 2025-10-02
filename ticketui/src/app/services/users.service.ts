@@ -15,10 +15,10 @@ export class UsersService {
     usersCount = computed(() => this._users().length);
 
     constructor() {
-        this.loadTickets();
+        this.loadUsers();
     }
 
-    loadTickets() {
+    loadUsers() {
         this.http
             .get<UserDto[]>(this.apiUrl)
             .subscribe((users) => this._users.set(users));
