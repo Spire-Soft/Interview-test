@@ -3,7 +3,6 @@ using Ticketapi.Models;
 
 namespace Ticketapi.Modules;
 
-// DTO for creating a ticket task
 public record CreateTicketTaskRequest(string Description, int? AssignedUserId);
 
 public class TicketTaskModule : IModule
@@ -15,7 +14,26 @@ public class TicketTaskModule : IModule
 
     public void MapEndpoints(IEndpointRouteBuilder endpoints)
     {
-        // Add a ticket task
+
+
+        endpoints.MapGet("/tasks", async (TicketTaskService service, int? assignedUserId) =>
+        {
+            var tasks = await service.ListTicketTasksAsync(assignedUserId);
+            return Results.Ok(tasks);
+        })
+        .WithName("ListTicketTasks")
+        .WithTags("TicketTasks");
+
+
+        endpoints.MapGet("/tasks/{taskId}", async (TicketTaskService service, int taskId) =>
+        {
+            var task = await service.GetTicketTaskByIdAsync(taskId);
+            return task != null ? Results.Ok(task) : Results.NotFound();
+        })
+        .WithName("GetTicketTaskById")
+        .WithTags("TicketTasks");
+
+
         endpoints.MapPost("/tickets/{ticketId}/tasks", async (TicketTaskService service, int ticketId, CreateTicketTaskRequest request) =>
         {
             var task = await service.AddTicketTaskAsync(ticketId, request.Description, request.AssignedUserId);
@@ -24,7 +42,7 @@ public class TicketTaskModule : IModule
         .WithName("AddTicketTask")
         .WithTags("TicketTasks");
 
-        // Assign a ticket task to a user
+
         endpoints.MapPost("/tasks/{taskId}/assign/{userId}", async (TicketTaskService service, int taskId, int userId) =>
         {
             var task = await service.AssignTicketTaskToUserAsync(taskId, userId);
@@ -33,13 +51,13 @@ public class TicketTaskModule : IModule
         .WithName("AssignTicketTaskToUser")
         .WithTags("TicketTasks");
 
-        // List all tasks for a ticket
+
         endpoints.MapGet("/tickets/{ticketId}/tasks", async (TicketTaskService service, int ticketId) =>
         {
             var tasks = await service.ListTasksForTicketAsync(ticketId);
             return Results.Ok(tasks);
         })
-        .WithName("ListTicketTasks")
+        .WithName("ListTicketTasksForTicket")
         .WithTags("TicketTasks");
     }
 }
