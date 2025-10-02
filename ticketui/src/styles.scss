@@ -1,1 +1,47 @@
 /* You can add global styles to this file, and also import other style files */
+/* You can add global styles to this file, and also import other style files */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+
+
+table .actions {
+  white-space: nowrap;
+  width: 2vw;
+}
+
+table .non-actions {
+  width: 100vw;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh; // take full screen height
+}
+
+.app-header {
+  flex: 0 0 auto;
+}
+
+.app-main {
+  flex: 1 1 auto;
+  display: flex;
+  overflow: hidden; // prevent double scrollbars
+}
+
+.app-sidebar {
+  flex: 0 0 200px; // sidebar width
+  background: #f8f9fa;
+  border-right: 1px solid #dee2e6;
+}
+
+.app-content {
+  flex: 1 1 auto;
+  overflow-y: auto; // ✅ scroll vertically when content is too tall
+  padding: 1rem;
+}
