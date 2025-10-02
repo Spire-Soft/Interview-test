@@ -1,0 +1,47 @@
+# =========================
+# .NET build artifacts
+# =========================
+**/bin/
+**/obj/
+**/out/
+**/*.exe
+**/*.dll
+**/*.pdb
+*.db
+*.log
+
+# VS / VS Code
+**/.vs/
+**/.vscode/
+**/*.user
+**/*.suo
+
+# Dependency caches
+**/project.lock.json
+**/project.assets.json
+**/*.nuget.props
+**/*.nuget.targets
+
+# =========================
+# Angular / Node build artifacts
+# =========================
+**/node_modules/
+**/dist/
+**/tmp/
+**/out-tsc/
+**/coverage/
+**/*.log
+
+# Angular specific
+**/.angular/
+**/.angular/cache/
+
+# Environment files
+**/*.env
+**/*.local
+
+# =========================
+# OS specific
+# =========================
+**/.DS_Store
+**/Thumbs.db
